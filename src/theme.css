@@ -1,0 +1,59 @@
+/* src/theme.css */
+
+:root {
+  --background-color-light: #ffffff;
+  --text-color-light: #333333;
+  --button-bg-light: #007bff;
+  --button-text-light: #ffffff;
+
+  --background-color-dark: #333333;
+  --text-color-dark: #ffffff;
+  --button-bg-dark: #6c757d;
+  --button-text-dark: #ffffff;
+}
+
+html.light {
+  background-color: var(--background-color-light);
+  color: var(--text-color-light);
+}
+
+html.dark {
+  background-color: var(--background-color-dark);
+  color: var(--text-color-dark);
+}
+
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.app-container {
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+html.light button {
+  background-color: var(--button-bg-light);
+  color: var(--button-text-light);
+}
+
+html.dark button {
+  background-color: var(--button-bg-dark);
+  color: var(--button-text-dark);
+}
